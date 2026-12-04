@@ -71,6 +71,8 @@ Designed and deployed a multi-service honeypot environment to observe suspicious
 - Validated detection through real-time alerts and security logs.
 - Investigated source/destination addresses, ports, timestamps, and rule signatures.
 
+[View GitHub Repository](https://github.com/Sanjith1236/Snort-3-IDS-SSH-FTP-Brute-Force-Attack-Detection)
+
 ### 3. Endpoint Malware Detection & Automated Quarantine
 
 **ClamAV | FreshClam | Bash | systemd | Linux**
@@ -80,6 +82,8 @@ Designed and deployed a multi-service honeypot environment to observe suspicious
 - Validated detection and quarantine using the safe EICAR test file.
 - Automated persistent monitoring through Bash and systemd.
 
+[View GitHub Repository](https://github.com/Sanjith1236/ClamAV-endpoint-protection)
+
 ### 4. Vulnerability Assessment & Penetration Testing
 
 **Web Application Security | SQL Injection | XSS | API Security**
@@ -88,6 +92,8 @@ Designed and deployed a multi-service honeypot environment to observe suspicious
 - Assessed SQL injection, reflected XSS, and session-management issues.
 - Documented findings and remediation recommendations.
 
+[View Case Study](https://sanjith1236.github.io/projects/vulnerability-assessment.html)
+
 ### 5. CVE-2026-8206 Analysis & Patch Validation
 
 **WordPress Kirki Plugin | REST API Security**
@@ -95,6 +101,8 @@ Designed and deployed a multi-service honeypot environment to observe suspicious
 - Researched and reproduced the documented vulnerability in an isolated lab.
 - Validated the affected behavior in version 6.0.6.
 - Retested patched version 6.0.7 and documented remediation behavior.
+
+[View GitHub Repository](https://github.com/Sanjith1236/CVE-2026-8206-Kirki-Exploit-Analysis)
 
 **More project evidence:** [Cybersecurity Portfolio](https://sanjith1236.github.io/)
 
