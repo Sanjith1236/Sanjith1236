@@ -155,12 +155,6 @@ Government Polytechnic College | 2022–2025
 - Cloud infrastructure and security monitoring.
 - AI-assisted threat detection and cyber deception.
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sanjith1236&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjith1236&layout=compact&theme=github_dark&hide_border=true)
-
 ## 🤝 Connect With Me
 
 I'm interested in connecting with cybersecurity professionals, SOC analysts, security researchers, and teams working on defensive security.
